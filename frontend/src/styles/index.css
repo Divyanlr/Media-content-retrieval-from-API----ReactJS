@@ -1,0 +1,157 @@
+:root {
+  --bg: #0b0e14;
+  --panel: #11151f;
+  --muted: #9aa4b2;
+  --text: #e6e6e6;
+  --accent: #3b82f6;
+  --border: #222938;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.searchbar {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  /* input + button */
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.searchbar input,
+.searchbar button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  outline: none;
+}
+
+.searchbar button {
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.error {
+  background: #2a1420;
+  border: 1px solid #8a2c4a;
+  color: #ffd4e0;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+}
+
+.thumb {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: #0f131c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.meta {
+  padding: 10px;
+  display: grid;
+  gap: 6px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.by,
+.small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.desc {
+  font-size: 12px;
+  opacity: .9;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 48px 0;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0 36px;
+  gap: 12px;
+}
+
+.footer button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
