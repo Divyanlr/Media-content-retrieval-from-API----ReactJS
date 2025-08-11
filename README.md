@@ -26,8 +26,14 @@ I focused on a clean, usable *React* frontend with a lightweight backend proxy t
 ## How to Run Locally
 
 *1. Backend*
-```bash
+
 cd backend
 cp .env .env   
+npm install
+npm run dev
+
+*1. FrontEnd*
+cd ../frontend
+rm -rf node_modules package-lock.json
 npm install
 npm run dev
